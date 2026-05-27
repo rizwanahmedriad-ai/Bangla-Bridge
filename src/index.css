@@ -1,0 +1,184 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Space Grotesk", ui-serif, system-ui, serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+/* ==========================================================================
+   PROFESSIONAL POLISH DESIGN THEME - UNIVERSAL LIGHT COLOR SCALE OVERRIDES
+   ========================================================================== */
+
+/* Outer Shell Background */
+.bg-slate-950 {
+  background-color: #F8FAFC !important;
+}
+
+/* Primary Card and Sidebar Body Backgrounds */
+.bg-slate-900, .bg-slate-940 {
+  background-color: #FFFFFF !important;
+}
+
+/* Supplementary Sub-Container Panels */
+.bg-slate-950\/50, .bg-slate-950\/80, .bg-slate-950\/70 {
+  background-color: #F1F5F9 !important;
+}
+
+/* Outline Borders & Thin Dividers */
+.border-slate-800, .border-slate-850, .border-slate-855, .border-slate-750 {
+  border-color: #E2E8F0 !important;
+}
+
+/* Main typography color mappings - Slate-900 equivalents for Light Theme readability */
+.text-slate-100, .text-slate-200 {
+  color: #0F172A !important;
+}
+
+.text-slate-300 {
+  color: #334155 !important;
+}
+
+.text-slate-400 {
+  color: #475569 !important;
+}
+
+.text-slate-500 {
+  color: #64748B !important;
+}
+
+.text-slate-650, .text-slate-600 {
+  color: #94A3B8 !important;
+}
+
+/* Vivid, High-Contrast Accents for Readable Light Mode */
+.text-emerald-400 {
+  color: #059669 !important; /* emerald-600 */
+}
+
+.text-teal-400 {
+  color: #0d9488 !important; /* teal-600 */
+}
+
+.text-indigo-400 {
+  color: #4f46e5 !important; /* indigo-600 */
+}
+
+.text-amber-400 {
+  color: #b45309 !important; /* amber-700 for readability */
+}
+
+.text-orange-400, .text-orange-500 {
+  color: #ea580c !important; /* orange-600 */
+}
+
+.text-blue-400 {
+  color: #2563eb !important; /* blue-600 */
+}
+
+.text-purple-400 {
+  color: #7c3aed !important; /* purple-600 */
+}
+
+/* Sub-panels and badge custom colors for light mode */
+.bg-emerald-500\/10 {
+  background-color: #ECFDF5 !important;
+}
+.bg-orange-500\/10 {
+  background-color: #FFF7ED !important;
+}
+.bg-blue-500\/10 {
+  background-color: #EFF6FF !important;
+}
+.bg-purple-500\/10 {
+  background-color: #F5F3FF !important;
+}
+.bg-indigo-500\/15, .bg-indigo-500\/10 {
+  background-color: #EEF2FF !important;
+}
+.bg-red-500\/10 {
+  background-color: #FEF2F2 !important;
+}
+
+/* Fine-tune Sidebar Nav Hover States and Specific Overrides */
+.hover\:bg-slate-800\/50:hover {
+  background-color: #F1F5F9 !important;
+  color: #0F172A !important;
+}
+
+.hover\:bg-slate-950\/70:hover {
+  background-color: #E2E8F0 !important;
+}
+
+/* Maintain crisp text contrast for actions with dark status backgrounds */
+button, .cursor-pointer {
+  transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* Clean, crisp shadows for cards and interactive inputs */
+.shadow-xl {
+  box-shadow: 0 10px 15px -3px rgba(15, 23, 42, 0.04), 0 4px 6px -4px rgba(15, 23, 42, 0.04) !important;
+}
+
+.shadow-sm, .shadow-md {
+  box-shadow: 0 1px 3px 0 rgba(15, 23, 42, 0.03), 0 1px 2px -1px rgba(15, 23, 42, 0.03) !important;
+}
+
+/* Keep primary action buttons highly vibrant */
+.bg-emerald-500 {
+  background-color: #059669 !important; /* emerald-600 */
+}
+.bg-emerald-500:hover, .hover\:bg-emerald-400:hover {
+  background-color: #047857 !important; /* emerald-700 */
+}
+
+.text-slate-950 {
+  color: #FFFFFF !important; /* Keep white text contrast inside green buttons */
+}
+
+/* Custom design aesthetics for the branding icon of Sidebar and Title Banners */
+.bg-gradient-to-tr.from-emerald-500.to-teal-400 {
+  background: linear-gradient(135deg, #059669 0%, #10b981 100%) !important;
+  color: #FFFFFF !important;
+}
+
+/* Form input elements */
+input, select {
+  background-color: #FFFFFF !important;
+  border-color: #CBD5E1 !important;
+  color: #0F172A !important;
+}
+
+input:focus, select:focus {
+  border-color: #059669 !important;
+  outline: none;
+  box-shadow: 0 0 0 2px rgba(5, 150, 105, 0.1) !important;
+}
+
+/* Ensure Bengali scripts stand out as premium and elegant display fonts */
+.font-serif {
+  font-family: "Space Grotesk", "Inter", sans-serif !important;
+  letter-spacing: -0.015em;
+}
+
+/* Ensure progress bars under the professional polish layout render cleanly */
+.bg-gradient-to-r.from-emerald-500.via-teal-400.to-indigo-500 {
+  background: linear-gradient(90deg, #10b981 0%, #06b6d4 50%, #6366f1 100%) !important;
+}
+
+/* Custom scrollbar matching the professional polish aesthetic */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #CBD5E1;
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #94A3B8;
+}

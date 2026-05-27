@@ -1,0 +1,6 @@
+{
+  "name": "BanglaBridge",
+  "description": "An interactive Bengali (Bangla) learning platform with spaced repetition, interactive lessons, progress tracking, quizzes, and standard database architecture guides.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
